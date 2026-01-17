@@ -2,6 +2,46 @@
 
 A fully-featured Unix shell implementation written entirely in C, providing a powerful command-line interface with support for built-in commands, process management, I/O redirection, pipelines, and signal handling.
 
+## Quick Start
+
+### Building and Running
+
+```bash
+# Clone or navigate to the project directory
+cd C-Shell
+
+# Build the shell
+make
+
+# Run the shell
+./shell.out
+```
+
+The shell will start with an interactive prompt showing your username, hostname, and current directory.
+
+### Basic Usage Examples
+
+```bash
+# Navigate directories
+<username@hostname:~> hop /tmp
+<username@hostname:/tmp> hop -    # Go back to previous directory
+
+# List files
+<username@hostname:~> reveal -la
+
+# Run commands in background
+<username@hostname:~> sleep 10 &
+
+# Use pipes and redirection
+<username@hostname:~> cat file.txt | grep "pattern" > output.txt
+
+# View command history
+<username@hostname:~> log
+
+# Exit the shell
+<username@hostname:~> exit
+```
+
 ## Features
 
 ### Core Shell Functionality
